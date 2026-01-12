@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <main>
+        <h1>Gere sua Senha</h1>
+
+        <section class="secaoSenha">
+            <input type="text" readonly id="senha">
+            <i class="far fa-copy" id="copyBnt" title="Clique para copiar!"></i>
+        </section>
+
+        <section class="opcoes">
+
+            <div class="opcao"> <!-- tamanho da senha -->
+                <label for="tamanhoSenha">Tamanho da Senha</label>
+                <input type="range" id="tamanho" min="6" max="24" value="12">
+                <span id="rangeValor">12</span>
+            </div>
+
+            <div class="opcao"> <!-- Maiusculas -->
+                <label for="maisculas">Incluir Maiusculas</label>
+                <input type="checkbox" id="maisculas" checked>
+            </div>
+
+             <div class="opcao"> <!-- Minusculas -->
+                <label for="minusculas">Incluir Minusculas</label>
+                <input type="checkbox" id="minusculas" checked>
+            </div>
+
+             <div class="opcao"> <!-- Numeros -->
+                <label for="numeros">Incluir Numeros</label>
+                <input type="checkbox" id="numeros" checked>
+            </div>
+
+            <div class="opcao"> <!-- Simbolos -->
+                <label for="simbolos">Incluir Simbolos</label>
+                <input type="checkbox" id="simbolos" checked>
+            </div>
+
+
+        
+        </section>
+
+        <button id="gerarSenha"> <!-- botao para gerar -->
+            <i class="fa fa-key"></i>
+            Gerar Senha
+        </button>
+
+        <section class="forcaSenha">
+            <p>Força da senha: <span id="labelForcaSenha">Media</span> </p>
+            <div class="medidorForca">
+                <div class="barraForca"></div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
