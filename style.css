@@ -75,7 +75,7 @@ h1:after {
     padding-right: 50px;
     border: none;
     background: transparent;
-    color: #4a5568;
+    color: var(--primary);
     letter-spacing: 1px;
     outline: none;
     border-radius: 10px;
